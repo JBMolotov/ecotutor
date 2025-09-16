@@ -1,0 +1,43 @@
+# Ambiente e configurações
+.env
+venv/
+env/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Dados
+data/chroma/
+data/corpus/*.pdf
+data/corpus/*.txt
+data/corpus/*.md
+data/corpus/*.json
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.idea/
+*.swp
+*.swo
